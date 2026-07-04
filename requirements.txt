@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+transformers
+torch
+wikipedia-api
+sqlalchemy
+pytest
+requests
